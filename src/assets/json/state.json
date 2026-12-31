@@ -47,5 +47,12 @@
       "name": "Maharashtra",
 	  "order": 7,
 	  "status": "A"
+    },
+    {
+      "id": 8,
+      "cid": 1,
+      "name": "Jharkhand",
+	  "order": 8,
+	  "status": "A"
     }
   ]

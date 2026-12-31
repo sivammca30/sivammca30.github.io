@@ -674,6 +674,19 @@
     "src": "images/instructors/India/TamilNadu/Chennai/22_gokulakrishnan.png",
     "order": 22,
     "status": "A"
+  },
+  {
+    "id": 53,
+    "cid": 1,
+    "sid": 8,
+    "sname": "Jharkhand",
+    "did": 17,
+    "dname": "Jharkhand",
+    "name": "MD. ALI RAZA",
+    "position": "Instructor",
+    "src": "images/instructors/India/Jharkhand/1_ALIRAZA.jpeg",
+    "order": 1,
+    "status": "A"
   }
 
 ]

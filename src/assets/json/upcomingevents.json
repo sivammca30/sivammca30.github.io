@@ -38,6 +38,22 @@
         "img": "images/events/madurai_state.jpeg", 
         "date": "2026-11-29", 
         "order": 5,
+        "status": "I"
+    },
+    { 
+        "id": 6, 
+        "title": "5th National Level Silambattam Open Championship - 2027",
+        "img": "images/events/wtsf_national_1.jpeg", 
+        "date": "2027-02-28", 
+        "order": 6,
+        "status": "A"
+    },
+    { 
+        "id": 7, 
+        "title": "5th National Level Silambattam Competition - Rules",
+        "img": "images/events/wtsf_national_2.jpeg", 
+        "date": "2027-02-28", 
+        "order": 7,
         "status": "A"
     }
 ]

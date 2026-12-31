@@ -126,6 +126,7 @@ export const AFFILIATES: Affiliate[] = [
   { id: 4, alt: "Karnataka" },
   { id: 5, alt: "Odisha" },
   { id: 6, alt: "Maharashtra" },
+  { id: 7, alt: "Jharkhand" },
 ];
 
 export const PROGRAMS: Program[] = [
